@@ -13,6 +13,6 @@ Thanks!
 
 Bạn có thể biến đổi mã này thành bất cứ thứ gì mà bạn muốn nhằm tăng tính tiện ích cho website của bạn và chúng tôi hy vọng rằng nó sẽ mang lại hiệu quả.
 
-Trong trường hợp bạn gặp sự cố hoặc cần hỗ trợ từ chúng tôi, đề nghị liên hệ với chúng tôi thôn qua website http://rada.asia hoặc thư điện tử thaitq@gmail.com
+Trong trường hợp bạn gặp sự cố hoặc cần hỗ trợ từ chúng tôi, đề nghị liên hệ với chúng tôi thông qua website http://rada.asia hoặc thư điện tử thaitq@gmail.com
 
 Chân thành cảm ơn!
